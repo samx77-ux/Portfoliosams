@@ -1,17 +1,17 @@
 [
   {
     "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-    "resume": "L'Union européenne envisage d'initier des démarches contre OpenAI et Anthropic dans le cadre de la mise en application du nouvel AI Act. Ces actions visent à vérifier la conformité des modèles d'IA générative majeurs aux exigences européennes en matière de transparence et de sécurité.",
+    "resume": "L'Union européenne s'apprêterait à lancer ses premières démarches officielles au titre du règlement sur l'IA contre OpenAI et Anthropic. Ces procédures visent à contrôler la conformité de leurs modèles génératifs avec les nouvelles règles de transparence et de sécurité imposées sur le continent.",
     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
   },
   {
     "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-    "resume": "Nvidia a publiquement détaillé les thématiques ciblées par les investigations menées par la SEC et le ministère de la Justice américain. Les autorités examinent notamment les pratiques commerciales du leader mondial des puces IA et d'éventuels abus de position dominante.",
+    "resume": "Nvidia a détaillé dans un document réglementaire l'étendue des investigations menées à son encontre par le gouvernement américain. Les autorités examinent notamment l'allocation de ses puces d'IA restreintes ainsi que d'éventuelles pratiques anticoncurrentielles dans le secteur.",
     "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
   },
   {
-    "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
-    "resume": "En vertu du Digital Markets Act (DMA), les géants du cloud AWS et Azure doivent désormais se plier à des règles strictes sur l'utilisation des données clients. Cette réglementation cherche à empêcher le verrouillage des entreprises et à garantir un marché plus ouvert pour les infrastructures hébergeant l'IA.",
-    "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/"
+    "titre": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
+    "resume": "L'automatisation et l'usage croissant de l'intelligence artificielle par les hackers entraînent une hausse sans précédent du volume des menaces informatiques. Cette saturation continue de cyberattaques met à rude épreuve les systèmes defensifs et les équipes de sécurité traditionnelles.",
+    "lien": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/"
   }
 ]
