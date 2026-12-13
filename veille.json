@@ -1,17 +1,17 @@
 [
   {
     "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-    "resume": "L'Union européenne s'apprêterait à lancer ses premières démarches officielles au titre du règlement sur l'IA contre OpenAI et Anthropic. Ces procédures visent à contrôler la conformité de leurs modèles génératifs avec les nouvelles règles de transparence et de sécurité imposées sur le continent.",
+    "resume": "L'Union européenne s'apprête à lancer des actions officielles au titre de l'AI Act contre les leaders du secteur que sont OpenAI et Anthropic. Ces enquêtes visent à contrôler la conformité de leurs modèles d'intelligence artificielle avec les nouvelles exigences légales européennes.",
     "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
   },
   {
-    "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-    "resume": "Nvidia a détaillé dans un document réglementaire l'étendue des investigations menées à son encontre par le gouvernement américain. Les autorités examinent notamment l'allocation de ses puces d'IA restreintes ainsi que d'éventuelles pratiques anticoncurrentielles dans le secteur.",
-    "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
+    "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+    "resume": "OpenAI franchit une nouvelle étape avec son modèle GPT-6.3 Astra, dont les capacités rivalisent directement avec celles de Claude Fable 5.2. L'innovation majeure réside dans son efficacité financière, réduisant les coûts d'exécution d'un facteur quatre.",
+    "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
   },
   {
-    "titre": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
-    "resume": "L'automatisation et l'usage croissant de l'intelligence artificielle par les hackers entraînent une hausse sans précédent du volume des menaces informatiques. Cette saturation continue de cyberattaques met à rude épreuve les systèmes defensifs et les équipes de sécurité traditionnelles.",
-    "lien": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/"
+    "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
+    "resume": "Nvidia a rendu publics les éléments clés au cœur des investigations menées à son encontre par le gendarme boursier américain et le ministère de la Justice. Ces enquêtes fédérales examinent de près les pratiques commerciales et la situation de monopole de l'entreprise sur le marché des composants IA.",
+    "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
   }
 ]
