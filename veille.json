@@ -1,17 +1,17 @@
 [
   {
-    "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-    "resume": "L'Union européenne s'apprête à lancer des actions officielles au titre de l'AI Act contre les leaders du secteur que sont OpenAI et Anthropic. Ces enquêtes visent à contrôler la conformité de leurs modèles d'intelligence artificielle avec les nouvelles exigences légales européennes.",
-    "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/"
+    "titre": "OpenAI lance Skydive : ChatGPT peut maintenant piloter votre ordinateur à la voix",
+    "resume": "OpenAI a lancé Skydive, une nouvelle fonctionnalité permettant à ChatGPT d'interagir directement avec l'ordinateur de l'utilisateur via des commandes vocales. Cette innovation offre la possibilité d'exécuter des tâches complexes et de contrôler des applications sans utiliser le clavier ni la souris.",
+    "lien": "https://www.lebigdata.fr/openai-lance-skydive-chatgpt-peut-maintenant-piloter-votre-ordinateur-a-la-voix"
   },
   {
-    "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
-    "resume": "OpenAI franchit une nouvelle étape avec son modèle GPT-6.3 Astra, dont les capacités rivalisent directement avec celles de Claude Fable 5.2. L'innovation majeure réside dans son efficacité financière, réduisant les coûts d'exécution d'un facteur quatre.",
-    "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/"
+    "titre": "Google lance un agent Gemini qui peut passer des appels à votre place… et il est gratuit",
+    "resume": "Google déploie un agent autonome basé sur Gemini capable de passer des appels téléphoniques gratuitement à la place de l'utilisateur. Cet outil permet de déléguer des tâches quotidiennes, comme effectuer des réservations ou se renseigner auprès des commerces.",
+    "lien": "https://www.lebigdata.fr/google-lance-un-agent-gemini-qui-peut-passer-des-appels-a-votre-place-et-il-est-gratuit"
   },
   {
-    "titre": "Nvidia énumère les sujets des enquêtes de la SEC et de la Justice",
-    "resume": "Nvidia a rendu publics les éléments clés au cœur des investigations menées à son encontre par le gendarme boursier américain et le ministère de la Justice. Ces enquêtes fédérales examinent de près les pratiques commerciales et la situation de monopole de l'entreprise sur le marché des composants IA.",
-    "lien": "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/"
+    "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
+    "resume": "La CNIL et l'ANSSI mettent à disposition l'outil PANAME afin d'évaluer la mémoire interne des modèles d'intelligence artificielle. Cette solution permet de vérifier si des données personnelles ou sensibles ont été conservées à la suite de leur entraînement.",
+    "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/"
   }
 ]
