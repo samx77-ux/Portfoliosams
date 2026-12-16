@@ -1,17 +1,17 @@
 [
   {
-    "titre": "OpenAI lance Skydive : ChatGPT peut maintenant piloter votre ordinateur à la voix",
-    "resume": "OpenAI a lancé Skydive, une nouvelle fonctionnalité permettant à ChatGPT d'interagir directement avec l'ordinateur de l'utilisateur via des commandes vocales. Cette innovation offre la possibilité d'exécuter des tâches complexes et de contrôler des applications sans utiliser le clavier ni la souris.",
-    "lien": "https://www.lebigdata.fr/openai-lance-skydive-chatgpt-peut-maintenant-piloter-votre-ordinateur-a-la-voix"
-  },
-  {
-    "titre": "Google lance un agent Gemini qui peut passer des appels à votre place… et il est gratuit",
-    "resume": "Google déploie un agent autonome basé sur Gemini capable de passer des appels téléphoniques gratuitement à la place de l'utilisateur. Cet outil permet de déléguer des tâches quotidiennes, comme effectuer des réservations ou se renseigner auprès des commerces.",
-    "lien": "https://www.lebigdata.fr/google-lance-un-agent-gemini-qui-peut-passer-des-appels-a-votre-place-et-il-est-gratuit"
+    "titre": "OpenAI réclame une agence fédérale pour réguler l’IA, quitte à se freiner elle-même",
+    "resume": "OpenAI plaide en faveur de la création d'une agence fédérale américaine dédiée à l'encadrement et à la régulation des modèles d'intelligence artificielle. L'entreprise se dit prête à accepter des contraintes réglementaires strictes afin de garantir un développement sécurisé et éthique de cette technologie.",
+    "lien": "https://www.lebigdata.fr/openai-reclame-une-agence-federale-pour-reguler-lia-quitte-a-se-freiner-elle-meme"
   },
   {
     "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
-    "resume": "La CNIL et l'ANSSI mettent à disposition l'outil PANAME afin d'évaluer la mémoire interne des modèles d'intelligence artificielle. Cette solution permet de vérifier si des données personnelles ou sensibles ont été conservées à la suite de leur entraînement.",
+    "resume": "Les autorités françaises de protection des données et de cybersécurité ont développé un outil nommé PANAME permettant d'analyser la mémoire des modèles d'IA. Ce dispositif aide à vérifier si des données personnelles ou sensibles ont été involontairement conservées lors de l'apprentissage.",
     "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/"
+  },
+  {
+    "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+    "resume": "L'écosystème mondial de l'intelligence artificielle reste massivement dépendant des processeurs conçus par Nvidia pour entraîner et exécuter ses modèles. Cette domination s'explique autant par la puissance de ses composants matériels que par la maturité de son environnement logiciel.",
+    "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/"
   }
 ]
