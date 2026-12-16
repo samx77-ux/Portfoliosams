@@ -1,17 +1,17 @@
 [
   {
-    "titre": "OpenAI réclame une agence fédérale pour réguler l’IA, quitte à se freiner elle-même",
-    "resume": "OpenAI plaide en faveur de la création d'une agence fédérale américaine dédiée à l'encadrement et à la régulation des modèles d'intelligence artificielle. L'entreprise se dit prête à accepter des contraintes réglementaires strictes afin de garantir un développement sécurisé et éthique de cette technologie.",
-    "lien": "https://www.lebigdata.fr/openai-reclame-une-agence-federale-pour-reguler-lia-quitte-a-se-freiner-elle-meme"
+    "titre": "Cette IA d’OpenAI aurait résolu une énigme mathématique vieux de 33 ans",
+    "resume": "Un modèle développé par OpenAI est parvenu à franchir un cap scientifique en résolvant une conjecture mathématique complexe restée inexpliquée depuis 33 ans. Cette prouesse démontre la capacité croissante des IA à contribuer directement à la recherche fondamentale.",
+    "lien": "https://www.lebigdata.fr/cette-ia-dopenai-aurait-resolu-une-enigme-mathematique-vieux-de-33-ans"
   },
   {
-    "titre": "La CNIL et l'ANSSI publient PANAME pour tester ce qu'un modèle d'IA a mémorisé",
-    "resume": "Les autorités françaises de protection des données et de cybersécurité ont développé un outil nommé PANAME permettant d'analyser la mémoire des modèles d'IA. Ce dispositif aide à vérifier si des données personnelles ou sensibles ont été involontairement conservées lors de l'apprentissage.",
-    "lien": "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/"
+    "titre": "Après 14 ans de carrière, cet ingénieur quitte Google et lance l’alerte sur l’IA",
+    "resume": "Un ingénieur expérimenté a fait le choix de quitter Google pour avertir le public des risques potentiels liés au développement rapide de l'IA. Il préconise une régulation plus stricte afin d'éviter d'éventuelles dérives éthiques et sécuritaires majeures.",
+    "lien": "https://www.lebigdata.fr/apres-14-ans-de-carriere-cet-ingenieur-quitte-google-et-lance-lalerte-sur-lia"
   },
   {
-    "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
-    "resume": "L'écosystème mondial de l'intelligence artificielle reste massivement dépendant des processeurs conçus par Nvidia pour entraîner et exécuter ses modèles. Cette domination s'explique autant par la puissance de ses composants matériels que par la maturité de son environnement logiciel.",
-    "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/"
+    "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+    "resume": "Cette avancée permet d'exécuter un modèle d'intelligence artificielle particulièrement volumineux directement sur une carte graphique grand public. Elle constitue un pas important vers la démocratisation et l'utilisation locale d'IA très performantes sans dépendre du cloud.",
+    "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
   }
 ]
