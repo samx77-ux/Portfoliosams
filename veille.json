@@ -1,17 +1,17 @@
 [
   {
-    "titre": "Cette IA d’OpenAI aurait résolu une énigme mathématique vieux de 33 ans",
-    "resume": "Un modèle développé par OpenAI est parvenu à franchir un cap scientifique en résolvant une conjecture mathématique complexe restée inexpliquée depuis 33 ans. Cette prouesse démontre la capacité croissante des IA à contribuer directement à la recherche fondamentale.",
-    "lien": "https://www.lebigdata.fr/cette-ia-dopenai-aurait-resolu-une-enigme-mathematique-vieux-de-33-ans"
+    "titre": "Microsoft Copilot dépasse les 80 millions d’utilisateurs par semaine en entreprise",
+    "resume": "Microsoft enregistre une adoption record de son assistant IA, qui compte désormais plus de 80 millions d'utilisateurs hebdomadaires dans le secteur professionnel. Cette croissance témoigne de l'intégration massive et rapide des outils d'intelligence artificielle générative au sein des entreprises.",
+    "lien": "https://www.lebigdata.fr/microsoft-copilot-80-millions-utilisateurs-entreprise"
   },
   {
-    "titre": "Après 14 ans de carrière, cet ingénieur quitte Google et lance l’alerte sur l’IA",
-    "resume": "Un ingénieur expérimenté a fait le choix de quitter Google pour avertir le public des risques potentiels liés au développement rapide de l'IA. Il préconise une régulation plus stricte afin d'éviter d'éventuelles dérives éthiques et sécuritaires majeures.",
-    "lien": "https://www.lebigdata.fr/apres-14-ans-de-carriere-cet-ingenieur-quitte-google-et-lance-lalerte-sur-lia"
+    "titre": "Après la NASA, des hackers armés d’IA frappent la justice américaine",
+    "resume": "Des cybercriminels exploitent désormais l'intelligence artificielle pour mener des attaques sophistiquées contre le système judiciaire des États-Unis. Cet incident fait suite à une offensive similaire contre la NASA, illustrant l'escalade des menaces liées à l'usage offensif de l'IA.",
+    "lien": "https://www.lebigdata.fr/apres-la-nasa-des-hackers-armes-dia-frappent-la-justice-americaine"
   },
   {
     "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-    "resume": "Cette avancée permet d'exécuter un modèle d'intelligence artificielle particulièrement volumineux directement sur une carte graphique grand public. Elle constitue un pas important vers la démocratisation et l'utilisation locale d'IA très performantes sans dépendre du cloud.",
+    "resume": "Une nouvelle méthode de quantification permet d'exécuter un modèle d'IA massif de 35 milliards de paramètres sur une simple carte graphique grand public. Cette avancée facilite le déploiement local de grands modèles de langage sans nécessiter d'infrastructures informatiques coûteuses.",
     "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/"
   }
 ]
